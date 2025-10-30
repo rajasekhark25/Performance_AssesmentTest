@@ -1,0 +1,21 @@
+Executed the test run with limited users (10 Threads ) due to limitaions of configurations with personal laptop. 
+Please find the observations below :
+
+Observations:
+
+1 .Transaction Failures due to Response Time Assertion:
+
+Some transactions failed because the configured response time assertion (> 1000 ms) was breached during the test run.
+
+This indicates that certain requests took longer than 1 second to complete.
+
+2. Connection Failures:
+
+A few samples failed with the error: “localhost:80 failed to respond”.
+
+This suggests the local server was either overloaded or temporarily unresponsive during concurrent execution.
+
+
+
+
+
